@@ -8,7 +8,7 @@ resolution-markers = [
 
 [[package]]
 name = "agent-starter-pack"
-version = "0.21.0"
+version = "0.21.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "backoff" },
@@ -20,9 +20,9 @@ dependencies = [
     { name = "rich" },
     { name = "tomli", marker = "python_full_version < '3.11'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4d/40/2cd6cb23c3d951372d7fd8a8bc2bbcad52549c81e9af062304f00cb2c01e/agent_starter_pack-0.21.0.tar.gz", hash = "sha256:fd28b8356eddb1e5bf9e7b7dce9736250aa9b1a4ee852e0e8d0fc77687ed265a", size = 11059167, upload-time = "2025-11-20T00:24:10.436Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6b/34/93b8ad61e5971b7074f782f3c110e810ebfd53c7a364cda6ff9799b74b5c/agent_starter_pack-0.21.1.tar.gz", hash = "sha256:c59ad29247b6829a1ff5e3ee11fb780e79bad5573b3bc5b546c5b4cb7f182757", size = 12218169, upload-time = "2025-11-25T00:12:36.997Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/68/29/9df04d4adf1edf1a341dc8fd088de7ac36219a52ad79e5a224e18aff6ea9/agent_starter_pack-0.21.0-py3-none-any.whl", hash = "sha256:e0e8f1c30b64e67e9bf727b045230801169fa801cdbe99e7ad3326743ff71cce", size = 3191823, upload-time = "2025-11-20T00:24:06.577Z" },
+    { url = "https://files.pythonhosted.org/packages/b2/6b/729693ca05ebbd69720bed1280cd8bb9dccc11dcadd0b6883583d127e59b/agent_starter_pack-0.21.1-py3-none-any.whl", hash = "sha256:b84f12bd9a110088b689964b241aaac47f284ef895fb5e31581720de6c1da71f", size = 3193938, upload-time = "2025-11-25T00:12:33.31Z" },
 ]
 
 [[package]]
